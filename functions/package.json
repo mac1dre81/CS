@@ -22,6 +22,9 @@
     "eslint": "^8.15.0",
     "eslint-config-google": "^0.14.0"
   },
+  "overrides": {
+    "glob": "^14.0.3"
+  },
   "allowScripts": {
     "@firebase/util": true,
     "@parcel/watcher": true,
